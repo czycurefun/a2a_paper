@@ -5,9 +5,6 @@
 > 排除：传统单智能体 jailbreak、单 Agent 直接提示注入、普通 RAG 注入；除非其核心机制在多 Agent 交互中产生传播、级联、协作或跨信任边界效应。
 > 用途：防御研究、威胁建模、评测设计。仅记录高层机制与风险，不提供可复现攻击 payload 或操作步骤。
 >
-> **本文整合两份来源**：
-> - `agent_agent_attack_vectors_2025plus.md`（arXiv 预印本为主的攻击面 taxonomy）
-> - `agent_agent_attack_vectors_published_venues.md`（已在 ICLR/NeurIPS/ACL/EMNLP/ICML 等会议正式发表的论文）
 >
 > 每篇论文用标签区分来源状态：
 > **`[会议]`** = 已在正式同行评审会议接收；**`[预印本]`** = 目前仅确认 arXiv；**`[背景]`** = 早于 2025 的前置工作。
